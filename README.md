@@ -1,6 +1,4 @@
-# APB-Based-SPI-Master-Verification-using-UVM-RAL
-A complete UVM testbench built from scratch to functionally verify an APB-interfaced SPI Master Controller— covering all 4 SPI modes, LSB/MSB transmission, RAL-based register verification, self-checking scoreboard, and 100% functional coverage.
-# APB-Based SPI Protocol Verification Using UVM & RAL
+# APB-Based-SPI-Master-Verification-using-UVM-and-RAL
 
 ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-UVM%201.1d-blue)
 ![Simulator](https://img.shields.io/badge/Simulator-QuestaSim-green)
